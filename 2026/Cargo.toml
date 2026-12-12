@@ -3,6 +3,9 @@ name = "aoc-2026"
 version = "0.1.0"
 edition = "2024"
 
+[dependencies]
+rustc-hash = "2"
+
 [[bin]]
 name = "day-01"
 path = "day-01/main.rs"
